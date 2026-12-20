@@ -8,6 +8,10 @@ const entry =
   'One star: it wakes me with the confidence of a rooster and the ' +
   'mercy of a debt collector; snooze is just a subscription to regret.';
 
+// Draft notes: a review needs a rating first, so one star opens
+// the line before any imagery. Rooster and debt collector give the
+// clock two kinds of authority, and the snooze subscription turns
+// five extra minutes into a recurring payment of regret.
 // Brief cap: under 140 characters.
 const cap = 140;
 if ([...entry].length > cap) {
