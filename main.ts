@@ -6,6 +6,7 @@ import { join } from 'node:path';
 // One line, written once. The length guard keeps the entry inside the
 // gate cap; the output directory honours MAKEFUN_OUTPUT_DIR for local runs.
 const entry = 'One star: it wakes me with the confidence of a rooster and the mercy of a debt collector; snooze is just a subscription to regret.';
+// Brief caps the review at 140 characters.
 const cap = 140;
 if ([...entry].length > cap) throw new Error(`entry over ${cap} characters`);
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
