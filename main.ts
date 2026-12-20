@@ -2,6 +2,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
+// Revised: review voice kept, snooze-as-subscription is the closer.
 // One line, written once. The length guard keeps the entry inside the
 // gate cap; the output directory honours MAKEFUN_OUTPUT_DIR for local runs.
 const entry = 'One star: it wakes me with the confidence of a rooster and the mercy of a debt collector; snooze is just a subscription to regret.';
